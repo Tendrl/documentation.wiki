@@ -32,7 +32,7 @@ API and Grafana based dashboard.
   anonymous access to Grafana main dashboard.
 
 * Tendrl server is listening on few other ports, which are not secured and
-  which are needed for internal communication (eg. to receive gluster hooks or
+  which are needed for internal communication (eg. to receive
   metrics data from storage machines). The only other component of Tendrl stack
   which can be protected via SSL is Etcd, as described in wikipage
   [Etcd SSL enabling using tendrl-ansible](https://github.com/Tendrl/documentation/wiki/Etcd-SSL-configuration-using-tendrl-ansible).
